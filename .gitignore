@@ -1,0 +1,9 @@
+# Ambiente local e arquivos temporários
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Resultados gerados pelos scripts
+resultados/*
+!resultados/.gitkeep
